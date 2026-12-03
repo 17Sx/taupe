@@ -31,7 +31,7 @@ jobs:
       # Security, or a public repository), so results cannot be uploaded: the job fails on any alert
       # instead, and the SARIF report is attached to the run. Once code scanning is enabled, switch to
       # `upload: always` (and `security-events: write`) to get the alerts in the Security tab.
-      - uses: github/codeql-action/analyze@1bd86f2fdb4b86187fa4059f16f31a3202acc9ea # v4.39.4
+      - uses: github/codeql-action/analyze@915412ff23e8b7659517e607487dbeae018f2934 # v4.39.5
         with:
           category: /language:javascript-typescript
           upload: never
