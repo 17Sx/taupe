@@ -47,7 +47,7 @@
     "electron-builder": "26.18.0",
     "eslint": "10.15.0",
     "globals": "17.14.0",
-    "typescript": "7.0.2"
+    "typescript": "7.1.2"
   },
   "dependencies": {
     "electron-updater": "6.8.11"
